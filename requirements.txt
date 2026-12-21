@@ -1,0 +1,12 @@
+torch
+torchvision
+opencv-python
+numpy
+scikit-learn
+matplotlib
+pandas
+tqdm
+
+# Optionnels
+wandb            # suivi des entraînements
+bar-chart-race   # barres animées de la démo (demande ffmpeg)

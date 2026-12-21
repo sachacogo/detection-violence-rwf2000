@@ -1,0 +1,15 @@
+# Données (non redistribuables)
+data/
+*.npy
+*.avi
+*.mp4
+
+# Checkpoints : seul celui de la démo est publié
+*.pth
+!experiences/FlowGatedLiteBN/checkpoint_epoch23.pth
+
+# Divers
+wandb/
+.ipynb_checkpoints/
+__pycache__/
+demo_figure.png

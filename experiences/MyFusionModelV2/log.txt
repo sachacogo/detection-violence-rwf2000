@@ -1,0 +1,38 @@
+# Modèle : MyFusionModelV2
+# Paramètres : 357762
+# Époques : 30 | batch : 4 | lr : 0.003 | weight decay : 1e-06 | StepLR(15, 0.7) | clipping : 1.0 | seed : 0
+# train_aug = mesuré pendant l'entraînement (augmentation + dropout)
+# train     = évaluation propre des vidéos d'entraînement (sans augmentation, mode eval)
+epoch	train_aug_loss	train_aug_acc	train_loss	train_acc	val_loss	val_acc	lr	temps_s	checkpoint
+1	0.6965	0.5000	0.6931	0.5000	0.6931	0.5000	0.003000	321	checkpoint_epoch01.pth
+2	0.6934	0.4875	0.6929	0.5000	0.6929	0.5000	0.003000	313	checkpoint_epoch02.pth
+3	0.6944	0.4500	0.6928	0.6062	0.6928	0.6500	0.003000	308	checkpoint_epoch03.pth
+4	0.6935	0.5000	0.6925	0.5000	0.6925	0.5000	0.003000	318	checkpoint_epoch04.pth
+5	0.6931	0.5000	0.6919	0.5000	0.6919	0.5000	0.003000	379	checkpoint_epoch05.pth
+6	0.6945	0.4375	0.6912	0.5000	0.6912	0.5000	0.003000	384	checkpoint_epoch06.pth
+7	0.6936	0.5062	0.6902	0.5312	0.6901	0.5000	0.003000	381	checkpoint_epoch07.pth
+8	0.6910	0.6000	0.6876	0.5000	0.6869	0.5000	0.003000	384	checkpoint_epoch08.pth
+9	0.6890	0.5687	0.6831	0.5250	0.6817	0.5000	0.003000	387	checkpoint_epoch09.pth
+# Reprise après l'époque 9 depuis le checkpoint (momentum de l'optimiseur réinitialisé)
+10	0.6965	0.4562	0.6835	0.5938	0.6824	0.6000	0.003000	323	checkpoint_epoch10.pth
+11	0.6889	0.5125	0.6808	0.7063	0.6796	0.7000	0.003000	303	checkpoint_epoch11.pth
+12	0.6859	0.5687	0.6707	0.6625	0.6680	0.7000	0.003000	309	checkpoint_epoch12.pth
+13	0.6714	0.5563	0.6659	0.5312	0.6538	0.5250	0.003000	316	checkpoint_epoch13.pth
+14	0.6711	0.5563	0.6464	0.6625	0.6331	0.7250	0.003000	318	checkpoint_epoch14.pth
+15	0.6921	0.5687	0.6466	0.6250	0.6192	0.6500	0.003000	374	checkpoint_epoch15.pth
+16	0.6654	0.6000	0.6211	0.7063	0.6030	0.7750	0.002100	378	checkpoint_epoch16.pth
+17	0.6356	0.7125	0.6135	0.6813	0.5861	0.7250	0.002100	376	checkpoint_epoch17.pth
+18	0.6406	0.6625	0.5958	0.7063	0.5713	0.7500	0.002100	389	checkpoint_epoch18.pth
+19	0.6606	0.6625	0.5838	0.7625	0.5781	0.7750	0.002100	388	checkpoint_epoch19.pth
+20	0.6075	0.6937	0.5669	0.7625	0.5537	0.7500	0.002100	412	checkpoint_epoch20.pth
+21	0.6379	0.6687	0.5739	0.7937	0.5871	0.7000	0.002100	395	checkpoint_epoch21.pth
+22	0.5903	0.7125	0.5693	0.8000	0.5918	0.7500	0.002100	393	checkpoint_epoch22.pth
+23	0.6165	0.6937	0.5324	0.7625	0.5238	0.7500	0.002100	306	checkpoint_epoch23.pth
+24	0.5365	0.7438	0.5928	0.7063	0.5645	0.7250	0.002100	301	checkpoint_epoch24.pth
+25	0.5805	0.7688	0.5012	0.8000	0.5252	0.8000	0.002100	318	checkpoint_epoch25.pth
+26	0.5171	0.7688	0.4812	0.8187	0.5046	0.8000	0.002100	311	checkpoint_epoch26.pth
+27	0.5832	0.7625	0.4843	0.8250	0.5572	0.8000	0.002100	323	checkpoint_epoch27.pth
+28	0.5083	0.7875	0.4387	0.8500	0.4915	0.8000	0.002100	319	checkpoint_epoch28.pth
+29	0.4911	0.7937	0.5129	0.7937	0.5427	0.7500	0.002100	320	checkpoint_epoch29.pth
+30	0.4896	0.8000	0.4099	0.8562	0.4846	0.7750	0.002100	310	checkpoint_epoch30.pth
+# Meilleure val loss : 0.4846 à l'époque 30 (val acc 0.7750) -> best_model.pth

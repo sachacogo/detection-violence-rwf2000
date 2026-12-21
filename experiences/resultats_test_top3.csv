@@ -1,0 +1,25 @@
+modele;checkpoint;val_auroc;test_auroc;test_acc
+FusionModel;époque 23;0.9300;0.8300;0.7500
+FusionModel;époque 17;0.9125;0.8400;0.6000
+FusionModel;époque 21;0.9125;0.8700;0.8000
+FusionModel;moyenne des 3;0.9183;0.8400;0.8000
+FlowGatedLiteBN;époque 23;0.9200;0.8900;0.8000
+FlowGatedLiteBN;époque 11;0.8950;0.8200;0.7500
+FlowGatedLiteBN;époque 19;0.8925;0.8600;0.8000
+FlowGatedLiteBN;moyenne des 3;0.9025;0.8700;0.8000
+ThreeBranchModel;époque 24;0.9200;0.6800;0.6500
+ThreeBranchModel;époque 21;0.9050;0.6700;0.6000
+ThreeBranchModel;époque 15;0.8850;0.6400;0.7000
+ThreeBranchModel;moyenne des 3;0.9033;0.6800;0.7000
+MyFusionModelV2;époque 21;0.9000;0.7400;0.7000
+MyFusionModelV2;époque 24;0.8875;0.6900;0.6000
+MyFusionModelV2;époque 18;0.8825;0.6600;0.5500
+MyFusionModelV2;moyenne des 3;0.8900;0.7000;0.6000
+MyFusionModelV5;époque 27;0.8725;0.7200;0.5500
+MyFusionModelV5;époque 15;0.8575;0.7000;0.6000
+MyFusionModelV5;époque 18;0.8550;0.6900;0.6500
+MyFusionModelV5;moyenne des 3;0.8617;0.7000;0.7000
+MyFusionModel;époque 21;0.8625;0.5300;0.5500
+MyFusionModel;époque 15;0.8350;0.6200;0.6000
+MyFusionModel;époque 12;0.8325;0.5200;0.5000
+MyFusionModel;moyenne des 3;0.8433;0.5700;0.6000
