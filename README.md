@@ -109,3 +109,8 @@ Weights & Biases tracking is optional.
   Surveillance Videos*, CVPR 2018).
 - Models, training, selection and evaluation: my own work. Only the starting template of the
   notebooks (data loading) was provided by the course (Heejoon Moon).
+
+## License
+
+The code is released under the MIT licence, see [`LICENSE`](LICENSE). The provided weights were
+trained on RWF-2000 and are subject to the dataset's terms of use (research only).
